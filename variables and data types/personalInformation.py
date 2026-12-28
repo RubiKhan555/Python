@@ -1,0 +1,8 @@
+name = input("What is your name")
+age = input("What is your age")
+location = input("where do you live")
+occupation = input("What is your occupation")
+print(f"My name is {name}")
+print(f"My age is {age}")
+print(f"I live in {location}")
+print(f"I work as a{occupation}")
